@@ -1,5 +1,6 @@
 package com.legaspi.nuorderingsystem;
 
+import android.content.Intent;
 import android.os.Bundle;
 import android.widget.Button;
 import android.widget.EditText;
@@ -25,6 +26,10 @@ public class MainActivity extends AppCompatActivity {
                 Toast.makeText(this, "Please enter username and password", Toast.LENGTH_SHORT).show();
             } else {
                 Toast.makeText(this, "Welcome, " + user + "!", Toast.LENGTH_SHORT).show();
+                Intent intent = new Intent(MainActivity.this, DashboardActivity.class);
+                intent.putExtra(DashboardActivity.EXTRA_USERNAME, user);
+                startActivity(intent);
+                finish();
             }
         });
     }
