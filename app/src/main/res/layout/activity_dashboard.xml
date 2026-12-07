@@ -107,10 +107,17 @@
                         android:id="@+id/btnBurgerMinus"
                         android:layout_width="40dp"
                         android:layout_height="40dp"
+                        android:minWidth="0dp"
+                        android:minHeight="0dp"
+                        android:insetTop="5dp"
+                        android:insetBottom="5dp"
+                        android:padding="0dp"
+                        android:gravity="center"
+                        android:includeFontPadding="false"
                         android:backgroundTint="@color/nu_blue"
                         android:text="-"
                         android:textColor="@color/white"
-                        android:textSize="18sp" />
+                        android:textSize="20sp" />
 
                     <TextView
                         android:id="@+id/tvBurgerQty"
@@ -126,10 +133,17 @@
                         android:id="@+id/btnBurgerPlus"
                         android:layout_width="40dp"
                         android:layout_height="40dp"
+                        android:minWidth="0dp"
+                        android:minHeight="0dp"
+                        android:insetTop="5dp"
+                        android:insetBottom="5dp"
+                        android:padding="0dp"
+                        android:gravity="center"
+                        android:includeFontPadding="false"
                         android:backgroundTint="@color/nu_blue"
                         android:text="+"
                         android:textColor="@color/white"
-                        android:textSize="18sp" />
+                        android:textSize="20sp" />
                 </LinearLayout>
             </com.google.android.material.card.MaterialCardView>
 
@@ -177,10 +191,17 @@
                         android:id="@+id/btnFriesMinus"
                         android:layout_width="40dp"
                         android:layout_height="40dp"
+                        android:minWidth="0dp"
+                        android:minHeight="0dp"
+                        android:insetTop="5dp"
+                        android:insetBottom="5dp"
+                        android:padding="0dp"
+                        android:gravity="center"
+                        android:includeFontPadding="false"
                         android:backgroundTint="@color/nu_blue"
                         android:text="-"
                         android:textColor="@color/white"
-                        android:textSize="18sp" />
+                        android:textSize="20sp" />
 
                     <TextView
                         android:id="@+id/tvFriesQty"
@@ -196,10 +217,17 @@
                         android:id="@+id/btnFriesPlus"
                         android:layout_width="40dp"
                         android:layout_height="40dp"
+                        android:minWidth="0dp"
+                        android:minHeight="0dp"
+                        android:insetTop="5dp"
+                        android:insetBottom="5dp"
+                        android:padding="0dp"
+                        android:gravity="center"
+                        android:includeFontPadding="false"
                         android:backgroundTint="@color/nu_blue"
                         android:text="+"
                         android:textColor="@color/white"
-                        android:textSize="18sp" />
+                        android:textSize="20sp" />
                 </LinearLayout>
             </com.google.android.material.card.MaterialCardView>
 
@@ -247,10 +275,17 @@
                         android:id="@+id/btnIcedTeaMinus"
                         android:layout_width="40dp"
                         android:layout_height="40dp"
+                        android:minWidth="0dp"
+                        android:minHeight="0dp"
+                        android:insetTop="5dp"
+                        android:insetBottom="5dp"
+                        android:padding="0dp"
+                        android:gravity="center"
+                        android:includeFontPadding="false"
                         android:backgroundTint="@color/nu_blue"
                         android:text="-"
                         android:textColor="@color/white"
-                        android:textSize="18sp" />
+                        android:textSize="20sp" />
 
                     <TextView
                         android:id="@+id/tvIcedTeaQty"
@@ -266,10 +301,17 @@
                         android:id="@+id/btnIcedTeaPlus"
                         android:layout_width="40dp"
                         android:layout_height="40dp"
+                        android:minWidth="0dp"
+                        android:minHeight="0dp"
+                        android:insetTop="5dp"
+                        android:insetBottom="5dp"
+                        android:padding="0dp"
+                        android:gravity="center"
+                        android:includeFontPadding="false"
                         android:backgroundTint="@color/nu_blue"
                         android:text="+"
                         android:textColor="@color/white"
-                        android:textSize="18sp" />
+                        android:textSize="20sp" />
                 </LinearLayout>
             </com.google.android.material.card.MaterialCardView>
 
@@ -317,10 +359,17 @@
                         android:id="@+id/btnChickenMinus"
                         android:layout_width="40dp"
                         android:layout_height="40dp"
+                        android:minWidth="0dp"
+                        android:minHeight="0dp"
+                        android:insetTop="5dp"
+                        android:insetBottom="5dp"
+                        android:padding="0dp"
+                        android:gravity="center"
+                        android:includeFontPadding="false"
                         android:backgroundTint="@color/nu_blue"
                         android:text="-"
                         android:textColor="@color/white"
-                        android:textSize="18sp" />
+                        android:textSize="20sp" />
 
                     <TextView
                         android:id="@+id/tvChickenQty"
@@ -336,10 +385,17 @@
                         android:id="@+id/btnChickenPlus"
                         android:layout_width="40dp"
                         android:layout_height="40dp"
+                        android:minWidth="0dp"
+                        android:minHeight="0dp"
+                        android:insetTop="5dp"
+                        android:insetBottom="5dp"
+                        android:padding="0dp"
+                        android:gravity="center"
+                        android:includeFontPadding="false"
                         android:backgroundTint="@color/nu_blue"
                         android:text="+"
                         android:textColor="@color/white"
-                        android:textSize="18sp" />
+                        android:textSize="20sp" />
                 </LinearLayout>
             </com.google.android.material.card.MaterialCardView>
 
